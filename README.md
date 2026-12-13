@@ -9,4 +9,4 @@ I am interested in wheat rust resistance and genebank data — how wild relative
 - **Germplasm Explorer 2.0** — passport data explorer for the *Aegilops tauschii* pangenome panel and Saudi wheat landraces, with published rust-resistance evidence. Live: https://malaika-pbg.github.io/germplasm-explorer-2/
 - **RustGene Atlas** — a catalogue of cloned wheat rust resistance genes (coming soon).
 
-After my studies, I plan to work for wheat improvement in Pakistan.
+Currently building portfolio projects on wheat germplasm and rust-resistance genes.
